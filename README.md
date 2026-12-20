@@ -175,3 +175,7 @@ python -m unittest -v test_analisador_logs.py
 ```
 
 O exercício não acessa a rede, não testa sistemas externos e usa somente dados fictícios. Ele serve para praticar leitura de arquivos, contadores, geração de relatórios e testes automatizados. Os resultados não substituem uma ferramenta de monitoramento ou uma investigação de segurança.
+
+## Licença
+
+Distribuído sob a licença MIT. Consulte o arquivo [LICENSE](./LICENSE).
